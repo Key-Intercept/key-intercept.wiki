@@ -1,8 +1,6 @@
-# Modes
-
 This is a comprehensive list of all modes currently available on Key-Intercept. As well as a description on how they work.
 
-## Running Order
+# Running Order
 
 Each mode in key intercept takes turns applying itself over your message. Since these are chained together, past modes are able to be affected by future ones. This is the execution order of each mode:
 
@@ -17,7 +15,7 @@ Each mode in key intercept takes turns applying itself over your message. Since 
 
 Well, this means that if a pet is gagged, their words will be convered to pet noises, which will then be edited by the gag. However, a gagged drone will still have their Header and Footer text as expected and this will not be affected by the gag.
 
-## Gag mode
+# Gag mode
 
 > This is Tom's favourite one
 
@@ -37,7 +35,7 @@ I am saying a message -> G ah gahigg a heghage
 
 As a result of the intelligence of this algorithm, it is theoretically possible to guess what the user is trying to say.
 
-## Pet Mode
+# Pet Mode
 
 This mode causes the user to begin to transform into a pet. Currently there are 7 animal types available, each with their own set of noises:
 
@@ -53,7 +51,7 @@ This mode causes the user to begin to transform into a pet. Currently there are 
 
 This program works by iterating over each word, for each one, a random number is generated. If this number is less than "pet-amount" then the word will be replaced with a random noise for the selected animal. This allows the simulation of a user "transforming" or "becoming" a pet rather than instantly being incomprehensible due to animal noises.
 
-## Drone Mode
+# Drone Mode
 
 Drone mode has 3 primary features: the header & footer text, depersonalisation and the *glitches*.
 
@@ -63,7 +61,7 @@ The depersonalisation works by using basic regex to stop the user from referring
 
 The glitches are an optional feature, where in which drones can be "damaged" which will increase the chance of "glitches". Where these glitches manifest in the form of `beep`s, `bzzt`s and word slurring. After health becomes less than 10, it will "bluescreen", causing any message to be replaced with "`This Drone haaaaas receieved bzzzzt, ppplease provide repaiirs using beep '/repair', tthank youu. Returned Error: 0x7547372482`"
 
-## Bimbo Mode
+# Bimbo Mode
 
 This mode is designed to cause the user to appear *dumb*. It does this by over using certain "gargle words" as well as limiting the maximum character length of words, to force the user to use shorter words.
 
@@ -81,7 +79,7 @@ It will then also check the character count of each word, if it is over the spec
 
 > Fun Face: This was developed at the same time as Pet Mode for a user who requested the ability to have a user sound like a "Bimbo Cow"
 
-## Horny Mode
+# Horny Mode
 
 > I do not like this mode its boring imo
 
