@@ -124,6 +124,55 @@ Publically visible by default: Yes
 
 DMs target by default: No
 
+## UWU
+
+### uwu-enable
+
+Enables uwu mode for a target user
+
+Who can use this: users who have been "[submitted](#submit)" to
+
+| Parameter Name | Required | Type        | Description                                                                          | Default Value |
+| -------------- | -------- | ----------- | ------------------------------------------------------------------------------------ | ------------- |
+| target         | Yes      | Server User | The person whom will be uwued                                                        | N/A           |
+| days           | No       | Number      | The number of days that this will be left on for                                     | Infinity      |
+| hours          | No       | Number      | The number of hours that this will be left on for (can spill into days if > 24)      | Infinity      |
+| mins           | No       | Number      | The number of minutes that this will be left on for (can spill into hours if > 60)   | Infinity      |
+| secs           | No       | Number      | The number of seconds that this will be left on for (can spill into minutes if > 60) | Infinity      |
+
+Publically visible by default: No
+
+DMs target by default: Yes
+
+## uwu-disable
+
+Disables uwu mode for a target user
+
+Who can use this: users who have been "[submitted](#submit)" to
+
+| Parameter Name | Required | Type        | Description                     | Default Value |
+| -------------- | -------- | ----------- | ------------------------------- | ------------- |
+| target         | Yes      | Server User | The person who will be de-uwued | N/A           |
+
+Publically visible by default: No
+
+DMs target by default: Yes
+
+### uwu-status
+
+Shows the settings for the users uwu
+
+Who can use this: anyone
+
+| Parameter Name | Required | Type        | Description                                    | Default Value |
+| -------------- | -------- | ----------- | ---------------------------------------------- | ------------- |
+| user           | Yes      | Server User | The person whos settings will be viewed        | N/A           |
+| silent         | No       | Boolean     | Whether this is invisible to the entire server | False         |
+
+Publically visible by default: Yes
+
+DMs target by default: No
+
 ## Pet
 
 ### Pet-enable
@@ -520,7 +569,7 @@ Who can use this: anyone
 
 | Parameter Name | Required | Type        | Description                              | Default Value |
 | -------------- | -------- | ----------- | ---------------------------------------- | ------------- |
-| user         | Yes      | Server User | The person whos whitelist will be edited | N/A           |
+| user           | Yes      | Server User | The person whos whitelist will be edited | N/A           |
 
 Publically visible by default: Yes
 
@@ -580,8 +629,8 @@ Blocks a sub from being able to control their own settings
 
 Who can use this: users who have been "[submitted](#submit)" to
 
-| Parameter Name | Required | Type        | Description                              | Default Value |
-| -------------- | -------- | ----------- | ---------------------------------------- | ------------- |
+| Parameter Name | Required | Type        | Description                             | Default Value |
+| -------------- | -------- | ----------- | --------------------------------------- | ------------- |
 | target         | Yes      | Server User | The person whos control will be blocked | N/A           |
 
 Publically visible by default: No
@@ -594,8 +643,8 @@ Shows the user's original message at the end of the edited message
 
 Who can use this: users who have been "[submitted](#submit)" to
 
-| Parameter Name | Required | Type        | Description                              | Default Value |
-| -------------- | -------- | ----------- | ---------------------------------------- | ------------- |
+| Parameter Name | Required | Type        | Description                           | Default Value |
+| -------------- | -------- | ----------- | ------------------------------------- | ------------- |
 | target         | Yes      | Server User | The person whos debug will be enabled | N/A           |
 
 Publically visible by default: No
@@ -608,8 +657,8 @@ Stops showing the user's original message at the end of the message
 
 Who can use this: users who have been "[submitted](#submit)" to
 
-| Parameter Name | Required | Type        | Description                              | Default Value |
-| -------------- | -------- | ----------- | ---------------------------------------- | ------------- |
+| Parameter Name | Required | Type        | Description                            | Default Value |
+| -------------- | -------- | ----------- | -------------------------------------- | ------------- |
 | target         | Yes      | Server User | The person whos debug will be disabled | N/A           |
 
 Publically visible by default: No

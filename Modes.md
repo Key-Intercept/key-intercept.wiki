@@ -86,3 +86,13 @@ It will then also check the character count of each word, if it is over the spec
 Horny Mode will randomly insert "horny" words between the words in the message.
 
 The current list of horny words is: "hmmph", "nngh", "ahhh", "ooh", "oohh", "mmm", "hehe", "hehehe", "heheh", "eheh", "ehehe", "eheheh", "guhh", "pleasee", "need to cumm", "oh goshh", "ohhh", "ahhh", "cummm", "gggg"
+
+# UWU Mode
+
+This mode will make someone talk with a bit of an uwu twist.
+
+It will automatically convert the following:
+
+- "th" --> "d"
+- "r" --> "w"
+- "u" --> "uw"
