@@ -13,6 +13,7 @@ The current modes are:
 - Bimbo Mode
 - Horny Mode
 - Drone Mode
+- UWU mode
 
 There is also a rules mode which provides the capacity to add custom rules using ReGex.
 
