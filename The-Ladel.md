@@ -327,6 +327,69 @@ Publically visible by default: No
 
 DMs target by default: Yes
 
+## Censored
+
+### Censored-enable
+
+Enables censored mode for a target user
+
+Who can use this: users who have been "[submitted](#submit)" to
+
+| Parameter Name | Required | Type        | Description                                                                          | Default Value |
+| -------------- | -------- | ----------- | ------------------------------------------------------------------------------------ | ------------- |
+| target         | Yes      | Server User | The person whom will be censored                                                     | N/A           |
+| days           | No       | Number      | The number of days that this will be left on for                                     | Infinity      |
+| hours          | No       | Number      | The number of hours that this will be left on for (can spill into days if > 24)      | Infinity      |
+| mins           | No       | Number      | The number of minutes that this will be left on for (can spill into hours if > 60)   | Infinity      |
+| secs           | No       | Number      | The number of seconds that this will be left on for (can spill into minutes if > 60) | Infinity      |
+
+Publically visible by default: No
+
+DMs target by default: Yes
+
+### Censored-disable
+
+Disables censored mode for a target user
+
+Who can use this: users who have been "[submitted](#submit)" to
+
+| Parameter Name | Required | Type        | Description                                      | Default Value |
+| -------------- | -------- | ----------- | ------------------------------------------------ | ------------- |
+| target         | Yes      | Server User | The person whom will be uncensored               | N/A           |
+
+Publically visible by default: No
+
+DMs target by default: Yes
+
+### Censored-set
+
+Accesses the censored mode related settings for the target user
+
+Who can use this: users who have been "[submitted](#submit)" to
+
+| Parameter Name | Required | Type        | Description                              | Default Value |
+| -------------- | -------- | ----------- | ---------------------------------------- | ------------- |
+| target         | Yes      | Server User | The person whos settings will be changed | N/A           |
+
+Publically visible by default: No
+
+DMs target by default: Yes
+
+### Censored-status
+
+Shows the settings for the users censored-mode
+
+Who can use this: anyone
+
+| Parameter Name | Required | Type        | Description                                    | Default Value |
+| -------------- | -------- | ----------- | ---------------------------------------------- | ------------- |
+| user           | Yes      | Server User | The person whos settings will be viewed        | N/A           |
+| silent         | No       | Boolean     | Whether this is invisible to the entire server | False         |
+
+Publically visible by default: Yes
+
+DMs target by default: No
+
 ## Rules
 
 ### Rules-enable

@@ -10,6 +10,8 @@ Each mode in key intercept takes turns applying itself over your message. Since 
 4. [Bimbo Mode](#bimbo-mode)
 5. [Gag Mode](#gag-mode)
 6. [Drone Mode](#drone-mode)
+7. [UWU Mode](#uwu-mode)
+8. [Censored Mode](#censored-mode)
 
 **What does this mean?**
 
@@ -96,3 +98,9 @@ It will automatically convert the following:
 - "th" --> "d"
 - "r" --> "w"
 - "u" --> "uw"
+
+# Censored Mode
+
+This mode will stop you saying certain things, it will replace any of these words with a "Censored replacement"
+
+The Censored replacement will repeat enough times to cover the entire length of the censored word.
