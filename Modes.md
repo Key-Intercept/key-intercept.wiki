@@ -57,7 +57,14 @@ This program works by iterating over each word, for each one, a random number is
 
 Drone mode has 3 primary features: the header & footer text, depersonalisation and the *glitches*.
 
-The header and footer text work by defining 2 pieces of text, 1 which will appear above the users message, and the other which will be below. These are wrapped in "\`" to give it a `code like effect`.
+The header and footer text work by defining 2 pieces of text, 1 which will appear above the users message, and the other which will be below. These are wrapped in "\`" to give it a `code like effect`. There are 4 options that will adapt to your message. These are:
+
+- Speech Mode (default)
+- Action mode (message wrapped in `*`)
+- Whisper Mode (message begins with `-# `)
+- Loud Mode (message wrapped in `**`)
+
+These blocks will also wrap around blocks of text, meaning if you send multiple messages without interruption, the blocks will only appear above the first and beneath the last, unless the mode changes.
 
 The depersonalisation works by using basic regex to stop the user from referring to themself using 1st person pronouns. Instead limiting them to refer to themselves as "This One" and "It"
 
